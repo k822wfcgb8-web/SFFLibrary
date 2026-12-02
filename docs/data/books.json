@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T01:24:37+00:00",
+ "generated": "2026-12-02T22:56:31+00:00",
  "source": "Bookclub_Master_List.md",
  "rows": [
   {
@@ -2048,10 +2048,10 @@
    "year": 2018,
    "month": 11,
    "status": "read",
-   "title": "New York 2140",
+   "title": "Survival",
    "part": null,
-   "author": "Robinson, Kim Stanley",
-   "series": "Standalone",
+   "author": "Czerneda, Julie E.",
+   "series": "Species Imperative #1",
    "previouslyRead": []
   },
   {
@@ -2182,10 +2182,10 @@
    "year": 2019,
    "month": 12,
    "status": "read",
-   "title": "The Dark Forest",
-   "part": "part 1 of 2",
-   "author": "Liu, Cixin",
-   "series": "Remembrance of Earth's Past #2",
+   "title": "Hyperion",
+   "part": null,
+   "author": "Simmons, Dan",
+   "series": "Hyperion Cantos #1",
    "previouslyRead": []
   },
   {
@@ -2203,7 +2203,7 @@
    "month": 2,
    "status": "read",
    "title": "The Dark Forest",
-   "part": "part 2 of 2",
+   "part": null,
    "author": "Liu, Cixin",
    "series": "Remembrance of Earth's Past #2",
    "previouslyRead": []
@@ -2241,12 +2241,14 @@
   {
    "year": 2020,
    "month": 6,
-   "status": "no-meeting",
-   "title": "No meeting",
+   "status": "read",
+   "title": "The Golden Compass",
    "part": null,
-   "author": "",
-   "series": "",
-   "previouslyRead": []
+   "author": "Pullman, Philip",
+   "series": "His Dark Materials #1",
+   "previouslyRead": [
+    "2005-02"
+   ]
   },
   {
    "year": 2020,
@@ -2301,11 +2303,11 @@
   {
    "year": 2020,
    "month": 11,
-   "status": "no-meeting",
-   "title": "No meeting",
-   "part": null,
-   "author": "",
-   "series": "",
+   "status": "read",
+   "title": "The Number of the Beast",
+   "part": "part 1 of 2",
+   "author": "Heinlein, Robert A.",
+   "series": "World as Myth",
    "previouslyRead": []
   },
   {
@@ -2313,7 +2315,7 @@
    "month": 12,
    "status": "read",
    "title": "The Number of the Beast",
-   "part": null,
+   "part": "part 2 of 2",
    "author": "Heinlein, Robert A.",
    "series": "World as Myth",
    "previouslyRead": []
@@ -2618,20 +2620,20 @@
    "year": 2023,
    "month": 6,
    "status": "read",
-   "title": "Odd Thomas",
+   "title": "The Peripheral",
    "part": null,
-   "author": "Koontz, Dean",
-   "series": "Odd Thomas #1",
+   "author": "Gibson, William",
+   "series": "Jackpot #1",
    "previouslyRead": []
   },
   {
    "year": 2023,
    "month": 7,
    "status": "read",
-   "title": "The Peripheral",
+   "title": "Odd Thomas",
    "part": null,
-   "author": "Gibson, William",
-   "series": "Jackpot #1",
+   "author": "Koontz, Dean",
+   "series": "Odd Thomas #1",
    "previouslyRead": []
   },
   {
@@ -2667,16 +2669,6 @@
   {
    "year": 2023,
    "month": 11,
-   "status": "no-meeting",
-   "title": "No meeting",
-   "part": null,
-   "author": "",
-   "series": "",
-   "previouslyRead": []
-  },
-  {
-   "year": 2023,
-   "month": 12,
    "status": "read",
    "title": "A Canticle for Leibowitz",
    "part": null,
@@ -2685,6 +2677,16 @@
    "previouslyRead": [
     "2014-12"
    ]
+  },
+  {
+   "year": 2023,
+   "month": 12,
+   "status": "no-meeting",
+   "title": "No meeting",
+   "part": null,
+   "author": "",
+   "series": "",
+   "previouslyRead": []
   },
   {
    "year": 2024,
@@ -2886,11 +2888,11 @@
   {
    "year": 2025,
    "month": 8,
-   "status": "unknown",
-   "title": "Unknown",
+   "status": "read",
+   "title": "All Clear",
    "part": null,
-   "author": "",
-   "series": "",
+   "author": "Willis, Connie",
+   "series": "Oxford Time Travel #4 (concludes Blackout)",
    "previouslyRead": []
   },
   {
@@ -2939,20 +2941,20 @@
    "year": 2026,
    "month": 1,
    "status": "read",
-   "title": "Multiple Titles",
+   "title": "The Winds of Dune",
    "part": null,
-   "author": "Multiple Authors",
-   "series": "—",
+   "author": "Herbert, Brian and Anderson, Kevin J.",
+   "series": "Heroes of Dune #2",
    "previouslyRead": []
   },
   {
    "year": 2026,
    "month": 2,
-   "status": "read",
-   "title": "The Winds of Dune",
+   "status": "unknown",
+   "title": "Unknown",
    "part": null,
-   "author": "Herbert, Brian and Anderson, Kevin J.",
-   "series": "Heroes of Dune #2",
+   "author": "",
+   "series": "",
    "previouslyRead": []
   },
   {
@@ -3054,11 +3056,11 @@
   {
    "year": 2026,
    "month": 12,
-   "status": "upcoming",
-   "title": "Upcoming",
+   "status": "read",
+   "title": "There Is No Antimemetics Division",
    "part": null,
-   "author": "",
-   "series": "",
+   "author": "qntm",
+   "series": "Standalone",
    "previouslyRead": []
   },
   {
